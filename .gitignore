@@ -24,3 +24,10 @@ yarn-debug.log*
 yarn-error.log*
 
 .vercel
+
+# .gitignore
+.env
+server/.env
+server/serviceAccountKey.json
+node_modules/
+dist/
